@@ -1,8 +1,10 @@
 # SONANCE AI
 
+> **Demo status:** The public demo is temporarily unavailable because VPS hosting has been paused. The source code and setup instructions remain available here. A screenshot of the application is included below.
+
 SONANCE AI is a web application for exploring the structure and measurable characteristics of audio tracks. It combines model-based music analysis with source-separated playback in a single workspace.
 
-**Live demo:** [sonance-ai.duckdns.org](https://sonance-ai.duckdns.org/)
+**Previous live demo (currently offline):** [sonance-ai.duckdns.org](https://sonance-ai.duckdns.org/)
 
 ![SONANCE AI — audio analysis workspace](screenshots/sonance-overview.jpg)
 
